@@ -2,18 +2,16 @@
 
 # Hi, I'm Ander 👋
 
-I work across systems, cybersecurity, and software development. I enjoy automating tasks and getting applications, services, and devices to work together.
+I'm a security engineer. At work I run security tests for clients and look after networks, servers and Microsoft 365. In my own time I build tools that make systems easier to see and control.
 
-Here you'll find tools for Windows and Linux, desktop automation, ESP32 projects, and Home Assistant integrations that bring my PC into my smart home over MQTT.
+## Projects
 
-## Projects to explore
-
-- [**WakeOnLan**](https://github.com/thegamerx1/wakeonlan) - Wake and remotely control computers from a web interface, with Rust agents for Windows and Linux.
-- [**StartUp**](https://github.com/thegamerx1/StartUp) - Modular Windows automation with AutoHotkey extensions you can enable and disable on the fly.
-- [**YoutubeDL-AHK**](https://github.com/thegamerx1/YoutubeDL-AHK) - A Windows GUI for downloading video and audio, with quality selection and subtitle support.
-- [**esp_clock**](https://github.com/thegamerx1/esp_clock) - An ESP32-S3 LED clock and display built with C++, featuring animations, MQTT, and OTA updates.
+- [**Samba Manager**](https://github.com/thegamerx1/samba-manager) - See every file operation on your Samba shares: who opened, created, renamed or deleted what, from which machine, and when.
+- [**Wake-on-LAN**](https://github.com/thegamerx1/wakeonlan) - A self-hosted dashboard to wake computers on your LAN, with Rust agents for Windows and Linux.
+- [**ESP32-S3 Clock**](https://github.com/thegamerx1/esp_clock) - An LED clock across three HUB75 panels, built in C++ with animations, MQTT and OTA updates.
+- [**Did U Watch**](https://github.com/thegamerx1/diduwatch) - Find sequels to the anime you've finished on AniList.
 
 ## Home Assistant integrations
 
-- [**DisplayMQTT**](https://github.com/thegamerx1/DisplayMQTT) - Control your monitors' brightness, contrast, and power from Home Assistant over DDC/CI and MQTT.
+- [**DisplayMQTT**](https://github.com/thegamerx1/DisplayMQTT) - Control your monitors' brightness, contrast and power from Home Assistant over DDC/CI and MQTT.
 - [**VoicemeeterMQTT**](https://github.com/thegamerx1/VoicemeeterMQTT) - Control Voicemeeter and Windows audio devices from Home Assistant, with MQTT discovery.
